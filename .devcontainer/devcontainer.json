@@ -1,0 +1,12 @@
+{
+  "name": "Oracle XE Codespace",
+  "image": "gvenzl/oracle-xe:21-slim",
+  "containerEnv": {
+    "ORACLE_PASSWORD": "Secret123!",
+    "APP_USER": "APP",
+    "APP_USER_PASSWORD": "Secret123!"
+  },
+  "forwardPorts": [1521, 1522],
+  "remoteUser": "oracle",
+  "postCreateCommand": "echo 'ready'"
+}
